@@ -23,3 +23,9 @@ Only download content you have permission to save. / Yalnızca kaydetme izniniz 
 ![Home](home-vekt.png)
 ![Settings](settings-vekt.png)
 ![Introduction](intro-vekt.png)
+
+
+## Screenshots / Ekran görüntüleri / 截图
+
+![Home](vekt-current-home.png)
+![Settings](vekt-current-settings.png)
